@@ -47,7 +47,7 @@ public class EmailListServlet extends HttpServlet {
                 message = "";
                 url = "/thanks.jsp";
                 UserDB.Insert(user);
-            }
+
 
             String to = email;
             String from = "letrongnghia2116@gmail.com";
@@ -80,9 +80,8 @@ public class EmailListServlet extends HttpServlet {
                                 + "FROM: " + from + "\n"
                                 + "SUBJECT: " + subject + "\n\n"
                                 + body + "\n\n");
+                }
             }
-            url = "/thanks.jsp";
-
             req.setAttribute("user", user);
             req.setAttribute("message", message);
         }
